@@ -70,7 +70,7 @@ Primary sources the 5-whys literature relies on:
 - Ohno, Taiichi (1988). *Toyota Production System: Beyond Large-Scale Production.* Productivity Press. ISBN 0-915299-14-3. (The origin of the "ask why five times" practice in Toyota's production system; see also `toyota-origins.md`.)
 - Serrat, Olivier (2009). "The Five Whys Technique." Asian Development Bank. Reissued as Serrat, Olivier (2017). "The Five Whys Technique." In *Knowledge Solutions*, pp. 307–310, Springer. doi:10.1007/978-981-10-0983-9_32. (Source of the "too basic to reach root-cause depth on its own" caveat, the advice to verify each answer on the spot, and the note that more or fewer than five whys may be needed.)
 - Card, Alan J. (2017). "The problem with '5 whys'." *BMJ Quality & Safety* 26(8): 671–677. doi:10.1136/bmjqs-2016-005849. (Critique that the fixed depth of five does not correlate with the root cause, and a recommendation to use other RCA tools.)
-- ISO/IEC 31010:2019, *Risk management – Risk assessment techniques.* (Lists the RCA-relevant techniques above.)
+- ISO/IEC 31010:2019, *Risk management – Risk assessment techniques.* (Lists the RCA-relevant techniques above; edition year confirmed against the IEC page.)
 
 Further sources cited by the Wikipedia "Root cause analysis" article (read in full; the article is a secondary source, so cite the originals where you can):
 
@@ -80,8 +80,6 @@ Further sources cited by the Wikipedia "Root cause analysis" article (read in fu
 - OSHA/EPA. "FactSheet: The Importance of Root Cause Analysis During Incident Investigation." (PDF.)
 - Manna, Zohar; Pnueli, Amir (1995). *Temporal Verification of Reactive Systems: Safety.* Springer. ISBN 978-0387944593. (Cited in the article for reactive-systems methods; not needed for general RCA.)
 - Toyota Motor Corporation (2003). "The 'Thinking' Production System" (PDF). Background on the practice.
-
-The ISO/IEC 31010 edition year (2019) was not stated by the article and is still to be verified against the standard itself.
 
 When quoting, cite the primary source where one is listed here, and do not rely on the summary alone.
 
